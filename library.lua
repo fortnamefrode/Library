@@ -6972,13 +6972,7 @@ do -- Library
             local R, G, B = Library.Theme.Default.Accent.R * 255, Library.Theme.Default.Accent.G * 255, Library.Theme.Default.Accent.B * 255
             --
             Library:UpdateWatermark(("game<font color='rgb(%d, %d, %d)'>sense</font>  <font color='rgb(%d, %d, %d)'>%s</font> <font size='10'>FPS</font>  %s"):format(R, G, B, R, G, B, "60", os.date("%X")))
-            --
-            Library:Notify({
-                Message = ("You are using <font color='rgb(%d, %d, %d)'>gamesense</font>. Join <font color='rgb(%d, %d, %d)'>@</font> discord.gg/3E82u6ecyW"):format(R, G, B, R, G, B),
-                Position = "Top Left",
-                Delay = 15
-            })
-            --
+            
             do -- Connections
                 Library:Connection(RunService.PostSimulation, function()
                     if Library.UI.Initialized and MainWatermark.Visible then
